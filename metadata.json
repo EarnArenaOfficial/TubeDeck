@@ -1,0 +1,6 @@
+{
+  "name": "TubeDeck",
+  "description": "Fast YouTube to MP3 audio and MP4 video converter and downloader.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
